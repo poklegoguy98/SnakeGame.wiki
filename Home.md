@@ -1,3 +1,5 @@
 Welcome to the SnakeGame wiki!
 
 # SnakeGame
+
+SnakeGame is a game about a snake trying to get as many foods as it can within a limited space while it's body grows in length. The body length and the limited space will be the obstacles of the game. The game will be over if the snake's head made contact with the border or it's own body. The player will need to use the arrow keys to control the snake. SnakeGame made it's first appearance on Nokia 6110 in 1997 and it was designed and developed by Taneli Armanto who is a Design Engineer. 
